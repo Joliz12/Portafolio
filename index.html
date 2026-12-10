@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soluciones con IA Generativa</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-content">
+            <a href="#" class="logo">Synth <span>IA</span></a>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#baneficios">Capacidades</a></li>
+                    <li><a href="#proyectos">Casos de Uso</a></li>
+                    <li><a href="#sobremi">Sobre mi</a></li>
+                    <li><a href="#planes">Planes</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </nav>
+            <div class="header-action">
+                <input type="search" id="serch-input" name="" placeholder="Buscar Modelo o Proyecto"
+                    aria-label="Buscar">
+                <a href="#contacto" class="btn btn-primary btn-sm">Consultar</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="breadcrums-bar">
+        <nav aria-label="breadcrums">
+            <ol class="breadcrums">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#proyecto">Portafolio</a></li>
+                <li aria-label="page">IA Generativa & Agencia Autonomos</li>
+            </ol>
+        </nav>
+    </div>
+
+    <section class="hero" id="inicio">
+        <div class="container hero-grid">
+
+            <div class="hero-text">
+                <span class="badge">
+                    Especialistas en LLMs, RAG y Agentes IA
+                </span>
+                <h1>
+                    Escala tu Negocio con Sistemas de Inteligencia Artificial Generativa
+                </h1>
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn btn-primary">Explorar Soluciones</a>
+                    <button id="openModalBtn" class="btn btn-outline">Probar Demo</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-mockup">
+                    <div class="mockup-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="mockup-title">agent.pipeline.py</span>
+                    </div>
+                    <div class="mockup-body">
+                        <div class="promtp-box">
+                            <span class="prompt-tag">USER PROMPT</span>
+                            <p>Analiza los 500 contratos de PDF y extrae clausuras de riesgo</p>
+                        </div>
+                        <div class="response-box">
+                            <span class="prompt-tag ia">IA ANGET . RAG</span>
+                            <p>500 Documentos indexados <br>14 alerta detectadas con el 99.2% de precision</p>
+                        </div>
+                        <div class="mockup-card">
+                            <strong>67%</strong>
+                            <span>Reduccion en tiempo operativo manual</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <main>
+        <section id="beneficios" class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>¿Como Potencia de la IA Generativa tu Operacion?</h2>
+                    <p>Implementaciones seguras privadas y conectadas directamente a la base de conocimientos de tu empresa</p>
+                </div>
+                <div class="grid-3">
+                    <div class="faeture-box">
+                        <div class="icon">🧠</div>
+                        <h3>Arquitecturas RAG privadas</h3>
+                        <p>conecta modelos de lengujes con tus documentos, base de datos y PDFs sin alucionaciones ni fugas de infomacion</p>
+                    </div>
+                    <div class="faeture-box">
+                        <div class="icon">🤖</div>
+                        <h3>Agentes autonomos Multi-pago</h3>
+                        <p>sistemas capaces de razonar, consultar APIs, redactar, informes y ejecutar tareas repitivas de principio a fin</p>
+                    </div>
+                    <div class="faeture-box">
+                        <div class="icon">🎨</div>
+                        <h3>Generacion Multimodal</h3>
+                        <p>automatixacion de contenido de texto, imagen, voz y video adaptado al tono y estilo visual de tu marca</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="proyectos" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Proyectos y Demos de IA generativa</h2>
+                    <p>filtra los casos de implemetacion segun el tipo de modelo de p tecnologia apliacada</p>
+                </div>
+                <div class="main-width-sidebar">
+                    <aside class="sidebar">
+                        <div class="sidebar-widget">
+                            <h3>Especialidad IA</h3>
+                            <ul class="filter-list">
+                                <li><button class="filter-btn active" data-filter="all">Todos los sistemas</button></li>
+                                <li><button class="filter-btn" data-filter="llm">LLMs y ChatBot RAG</button></li>
+                                <li><button class="filter-btn" data-filter="vision">generacion visual y videos</button></li>
+                                <li><button class="filter-btn" data-filter="agent">Agentes y automatizacion</button></li>
+                            </ul>
+                        </div>
+                        <div class="sidebarwidget">
+                            <h3>Stacks & Models</h3>
+                            <div class="tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">LangChain</span>
+                                <span class="tag">OpenAI API</span>
+                                <span class="tag">Claude</span>
+                                <span class="tag">Flame 3</span>
+                                <span class="tag">Pinecone</span>
+                                <span class="tag">ComfyUI</span>
+                                <span class="tag">n8n</span>
+                            </div>
+                        </div>
+                    </aside>
+                    <div id="projectsGrid" class="projects-grid">
+                        <article class="card project-card" data-category="llm">
+                            <div class="card img" style="background: linear-gradient(135deg,#6366f1, #312e81);">
+                                <span>Copilot Legal RAG</span>
+                            </div>
+                            <div class="card-body">
+                                <span class="card-cat">
+                                    LLMs & Chatbots RAG
+                                </span>
+                                <h3>Asistente Juridico inteligente</h3>
+                                <p>busqueda semeantia y redaccion asistida sobre mas de 10.000 normativas y contratos con citas verificable</p>
+                                <a href="#contacto" class="card-link">Solicitar Arquitectura</a>
+                            </div>
+                        </article>
+                        <article class="card project-card" data-category="vision">
+                            <div class="card-img" style="background: linear-gradient(135deg, #ec4899, #831843);">
+                                <span>Studio Visual IA</span>
+                            </div>
+                            <div class="card-body">
+                                <span class="card-cat">Generacion Visual & Video</span>
+                                <p>pipeline con modelos de difusion entrenados con ioRA para crear infografias de productos en multiples escenarios</p>
+                                <a href="#contacto" class="card-link">Solicitar Arquitectura</a>
+                            </div>
+                        </article>
+                        <article class="card project-card" data-category="agents">
+                            <div class="card-img" style="background: linear-gradient(135deg, #0d9488, #115e59);">
+                                <span>Agente SDR 24/7</span>
+                            </div>
+                            <div class="card-body">
+                                <span class="card-cat">Agentes & Automaticos</span>
+                                <h3>Calificador y Automaticos</h3>
+                                <p>AAgentes conectado a CRM y whatsapp que investiga prospectos, responde dudas tecnicas y reuniones</p>
+
+                                <a href="#contacto" class="card-link">Solicitar Arquitectura</a>
+                            </div>
+                        </article>
+                        <article class="card project-card" data-category="llm">
+                            <div class="card-img" style="background: linear-gradient(135deg, #8b5cf6, #4c1d46 );">
+                                <span>voicebot soperte</span>
+                            </div>
+                            <div class="card-body">
+                                <span class="card-cat">LLms & Chatbots RAG</span>
+                                <p>asistente telefonico con voz </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section bg-light"></section>
+
+        <section id="sobremi" class="section"></section>
+
+        <section id="planes" class="section bg-light"></section>
+
+        <section id="fag" class="section"></section>
+
+        <section class="cta-banner"></section>
+
+        <section id="contacto" class="section bg-light"></section>
+
+    </main>
+
+    <footer></footer>
+
+    <div id="quickModal" class="modal"></div>
+
+    <script src="js/index.js"></script>
+</body>
+
+</html>
